@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Youssef G. | Government Proposal Writer</title>
+<meta name="description" content="Freelance government proposal support for small businesses: solicitation review, compliance matrices, vendor sourcing, pricing support and compliant proposal writing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#14213d; --ink-soft:#3d4a66; --muted:#6b7488;
+    --paper:#f7f5f0; --card:#ffffff; --line:#e4e0d6;
+    --accent:#b8892d; --accent-soft:#f3ead6; --navy:#1d2c52;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;letter-spacing:-.01em}
+  .eyebrow{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+
+  nav{position:sticky;top:0;background:rgba(247,245,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  nav .brand{font-family:Fraunces,serif;font-weight:600;font-size:19px;text-decoration:none}
+  nav ul{display:flex;gap:28px;list-style:none;font-size:15px;color:var(--ink-soft)}
+  nav ul a{text-decoration:none}
+  nav ul a:hover{color:var(--ink)}
+
+  .hero{padding:72px 0 64px}
+  .hero .wrap{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center}
+  .hero h1{font-size:clamp(36px,5vw,54px);margin:14px 0 20px}
+  .hero p.lead{font-size:19px;color:var(--ink-soft);max-width:34em}
+  .hero .photo{position:relative}
+  .hero .photo img{width:100%;border-radius:18px;display:block;box-shadow:0 24px 48px -24px rgba(20,33,61,.35)}
+  .hero .badge{position:absolute;left:-22px;bottom:28px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;box-shadow:0 12px 30px -16px rgba(20,33,61,.3)}
+  .hero .badge b{display:block;font-family:Fraunces,serif;font-size:26px;color:var(--navy);line-height:1.1}
+  .hero .badge span{font-size:13px;color:var(--muted)}
+  .cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:13px 22px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--navy)}
+  .btn.primary{background:var(--navy);color:#fff}
+  .btn.primary:hover{background:#0f1a36}
+  .btn.ghost{color:var(--navy)}
+  .btn.ghost:hover{background:var(--accent-soft)}
+
+  section{padding:72px 0}
+  section.alt{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .head{max-width:640px;margin-bottom:40px}
+  .head h2{font-size:clamp(28px,3.4vw,38px);margin-top:10px}
+  .head p{color:var(--ink-soft);margin-top:12px}
+
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .svc{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px}
+  .svc .num{font-family:Fraunces,serif;color:var(--accent);font-size:15px;font-weight:600}
+  .svc h3{font-size:21px;margin:8px 0 10px}
+  .svc p{font-size:15.5px;color:var(--ink-soft)}
+
+  .fit{margin-top:28px;padding:18px 22px;border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 10px 10px 0;font-size:15.5px;color:var(--ink-soft)}
+  .fit b{color:var(--ink)}
+
+  .samples{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+  .sample{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .15s ease,box-shadow .15s ease}
+  .sample:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(20,33,61,.35)}
+  .sample .thumb{background:#ece8de;padding:22px 22px 0;height:230px;overflow:hidden}
+  .sample .thumb img{width:100%;display:block;border-radius:6px 6px 0 0;box-shadow:0 6px 18px -8px rgba(0,0,0,.25)}
+  .sample .body{padding:22px 24px 26px}
+  .sample .tag{font-size:12.5px;font-weight:600;color:var(--accent);letter-spacing:.08em;text-transform:uppercase}
+  .sample h3{font-size:21px;margin:6px 0 8px}
+  .sample p{font-size:15px;color:var(--ink-soft)}
+  .sample .open{margin-top:14px;font-size:14.5px;font-weight:600;color:var(--navy)}
+
+  .timeline{display:grid;gap:18px}
+  .role{display:grid;grid-template-columns:200px 1fr;gap:28px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px}
+  .role .when{font-size:14px;color:var(--muted)}
+  .role .when b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+  .role h3{font-size:21px;margin-bottom:4px}
+  .role .org{font-size:15px;color:var(--muted);margin-bottom:12px}
+  .role ul{padding-left:18px;color:var(--ink-soft);font-size:15.5px}
+  .role li{margin:4px 0}
+  .stat{display:inline-block;background:var(--accent-soft);color:#7a5a17;font-weight:600;font-size:14px;border-radius:999px;padding:4px 12px;margin-bottom:12px}
+
+  .contact{text-align:center}
+  .contact .head{margin:0 auto 28px}
+  .contact .cta{justify-content:center}
+  footer{padding:28px 0;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+  @media (max-width:820px){
+    nav ul{display:none}
+    .hero .wrap{grid-template-columns:1fr;gap:36px}
+    .hero .photo{max-width:380px}
+    .hero .badge{left:12px}
+    .services,.samples{grid-template-columns:1fr}
+    .role{grid-template-columns:1fr;gap:10px}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Youssef G.</a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#samples">Work samples</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Government Proposal Writer</div>
+      <h1>Compliant, on-time bids for small businesses chasing government contracts.</h1>
+      <p class="lead">I handle the part of bidding that eats your time: reading the solicitation, building the compliance matrix, sourcing vendors and subcontractors, collecting quotes, and turning it all into a proposal that meets every requirement.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://www.upwork.com/freelancers/~019d67aa86852f66d0" target="_blank" rel="noopener">Hire me on Upwork</a>
+        <a class="btn ghost" href="#samples">See work samples</a>
+      </div>
+    </div>
+    <div class="photo">
+      <img src="assets/youssef.jpg" alt="Portrait of Youssef G.">
+      <div class="badge"><b>10 awards</b><span>federal contracts I contributed to, $500K+</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="alt" id="services">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">Services</div>
+      <h2>From solicitation to submission</h2>
+      <p>Pick one step or hand me the whole bid. Federal, state, local and education (SLED) opportunities.</p>
+    </div>
+    <div class="services">
+      <div class="svc"><div class="num">01</div><h3>Bid / no-bid review</h3><p>A one-page summary of requirements, deadlines, evaluation criteria and risks, with a clear go or no-go recommendation.</p></div>
+      <div class="svc"><div class="num">02</div><h3>Compliance matrix</h3><p>Every requirement in Sections C, L and M mapped to a proposal section, an owner and a status, so nothing is missed.</p></div>
+      <div class="svc"><div class="num">03</div><h3>Sourcing &amp; pricing support</h3><p>Qualified vendors and subcontractors found, competitive quotes collected and compared, and pricing worksheets supported.</p></div>
+      <div class="svc"><div class="num">04</div><h3>Proposal writing</h3><p>Technical and management volumes written, edited and formatted to the solicitation's exact instructions.</p></div>
+      <div class="svc"><div class="num">05</div><h3>Final compliance check</h3><p>A line-by-line review against the matrix before submission: page limits, formats, forms and amendments.</p></div>
+      <div class="svc"><div class="num">06</div><h3>Outreach &amp; marketing</h3><p>B2B client targeting, email outreach and social media plans, drawn from my day-to-day work in business development.</p></div>
+    </div>
+    <div class="fit"><b>Best fit:</b> small and mid-size contractors in facilities maintenance, mechanical, fire protection, waste disposal, environmental and water services, and general construction and repair.</div>
+  </div>
+</section>
+
+<section id="samples">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">Work samples</div>
+      <h2>See how I work</h2>
+      <p>Illustrative samples built on fictional briefs. They contain no client data and no content from real proposals.</p>
+    </div>
+    <div class="samples">
+      <a class="sample" href="assets/Sample_Compliance_Matrix_Youssef_G.pdf" target="_blank" rel="noopener">
+        <div class="thumb"><img src="assets/thumb-matrix.jpg" alt="First page of the sample compliance matrix"></div>
+        <div class="body">
+          <div class="tag">Government proposals</div>
+          <h3>Compliance matrix: federal facilities maintenance RFP</h3>
+          <p>Solicitation snapshot, requirement-by-requirement matrix, evaluation crosswalk and bid/no-bid summary.</p>
+          <div class="open">Open PDF &rarr;</div>
+        </div>
+      </a>
+      <a class="sample" href="assets/Social_Media_30-Day_Plan_Sample_Youssef_G.pdf" target="_blank" rel="noopener">
+        <div class="thumb"><img src="assets/thumb-social.jpg" alt="First page of the sample 30-day social media plan"></div>
+        <div class="body">
+          <div class="tag">Marketing &amp; outreach</div>
+          <h3>30-day social media &amp; outreach plan</h3>
+          <p>Accounts setup, weekly content and SEO, email and LinkedIn outreach, website, newsletter and retargeting.</p>
+          <div class="open">Open PDF &rarr;</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="experience">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">Experience</div>
+      <h2>Proposals and business development</h2>
+    </div>
+    <div class="timeline">
+      <div class="role">
+        <div class="when"><b>Mar 2026 – Present</b>Full-time</div>
+        <div>
+          <h3>Sales Consultant</h3>
+          <div class="org">B2B water safety &amp; Legionella testing (CDC ELITE-certified laboratory)</div>
+          <ul>
+            <li>Target and build relationships with healthcare, hospitality, commercial and industrial facilities</li>
+            <li>Help clients identify compliance-focused testing solutions and strengthen water safety programs</li>
+            <li>Technical and pre-sales consulting</li>
+          </ul>
+        </div>
+      </div>
+      <div class="role">
+        <div class="when"><b>Nov 2024 – Feb 2026</b>Richmond, Virginia, US</div>
+        <div>
+          <h3>SBU Proposals Associate</h3>
+          <div class="org">I-2-I Solutions, Inc.</div>
+          <span class="stat">Contributed to 10 federal awards, $500K+, in my first year</span>
+          <ul>
+            <li>Supported federal proposals across medical and nuclear waste disposal, fire protection systems, infrastructure repair and mechanical maintenance</li>
+            <li>Sourced qualified vendors and subcontractors and obtained competitive quotes</li>
+            <li>Supported pricing analysis and ensured submissions met solicitation requirements</li>
+            <li>Prepared final proposals under tight deadlines</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">Contact</div>
+      <h2>Have a bid coming up?</h2>
+      <p>Send me the solicitation number and your deadline. I'll tell you within 24 hours what it takes to submit a compliant bid.</p>
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="https://www.upwork.com/freelancers/~019d67aa86852f66d0" target="_blank" rel="noopener">Message me on Upwork</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/youssef-gma-026792227/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Youssef G. · Government Proposal Writer</span>
+    <span>English · French · Arabic</span>
+  </div>
+</footer>
+
+</body>
+</html>
